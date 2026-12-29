@@ -28,7 +28,7 @@ const INHALT = {
   projekte: [
     {
       id: 'spielmenue',
-      name: 'PS Menu', marken: ['C++', 'v0.9.0'],
+      name: 'PS Menu', marken: ['C++', 'v1.0.0'],
       kurz: ['Menü über dem Spiel, geöffnet mit dem PS5-\u2060Controller.', 'Idee und Tests von mir, Code von der KI Claude.'],
       suche: 'Trailer Video YouTube Remotion OBS',
       youtube: { id: 'j0wfvRN_DNQ', kanal: 'https://www.youtube.com/@adnan_kz', titel: 'PS Menu: Trailer', dauer: '0:57', bild: 'bilder/trailer.jpg' },
@@ -37,23 +37,24 @@ const INHALT = {
         ['Testen', 'Das Programm schreibt bei jedem Test ein Protokoll. So sieht man, an welcher Stelle etwas hakt.'],
         ['Erster Fehler', 'Am Anfang hat das Spiel jeden Knopfdruck im Menü mitbekommen. Jetzt ist der Controller für das Spiel gesperrt, solange das Menü offen ist.'],
         ['Zweiter Fehler', 'Die Aufnahme hat nur Tastenkürzel an NVIDIA geschickt, und nichts ist passiert. Jetzt läuft sie über die Game Bar von Windows.'],
-        ['Versionen', 'Version 0.6.0 kam am 18.12.2026 auf GitHub, Version 0.9.0 am 26.12.2026 mit YouTube Music, Discord und neuem Design.'],
+        ['Versionen', 'Version 0.6.0 kam am 18.12.2026 auf GitHub, Version 0.9.0 am 26.12.2026 mit YouTube Music, Discord und neuem Design. Seit dem 29.12.2026 gibt es Version 1.0.0 mit Installer, Tutorial und vier Sprachen.'],
         ['Trailer', 'Die Spielszenen aus Rocket League habe ich mit OBS aufgenommen. Das Video selbst ist mit Remotion gebaut, also aus Code statt in einem Schnittprogramm. Den Code dafür hat auch Claude geschrieben.']],
       fotos: [['bilder/spielmenue-2.jpg', 'PS Menu: Party mit Discord'], ['bilder/spielmenue-3.jpg', 'PS Menu: YouTube Music im Menü']],
       titel: 'Spielmenü für den PC',
       satz: 'Ein Druck auf den Controller, und das Menü liegt über dem Spiel.',
-      tags: ['C++', 'PS5-\u2060Controller'], status: 'v0.9.0',
+      tags: ['C++', 'PS5-\u2060Controller'], status: 'v1.0.0',
       foto: { datei: 'spielmenue.jpg', name: 'spielmenue', w: 1190, h: 669 },
       fotoAlt: 'PS Menu: Aufnahmen und Screenshots neben dem laufenden Spiel',
       text: [
         'PS Menu ist ein kleines Windows-Programm. Wer am PC mit dem PS5-\u2060Controller spielt, hält die PS-Taste gedrückt und bekommt ein Menü über dem laufenden Spiel. Darin stellt man die Lautstärke jeder App ein, steuert die Musik und Discord, macht Aufnahmen oder schaltet den PC aus.',
         'Es ist mein erstes ernsthaftes Projekt mit KI. Vorher hatte ich mir schon kleine Sachen für mich selbst gebaut, zum Beispiel eine Seite für meine Finanzen und Apps zum Lernen.'
       ],
-      stand: 'Der Code von Version 0.9.0 liegt auf GitHub. An der Beta arbeite ich.',
+      stand: 'Version 1.0.0 ist fertig und kostenlos. Sie läuft unter Windows 10 und 11 mit einem PS5-\u2060Controller über Bluetooth.',
       link: 'https://github.com/Adnan123kz/ps-menu',
+      download: 'https://github.com/Adnan123kz/ps-menu/raw/main/descargar/PSMenu-Instalar.exe',
       werkzeuge: [
         ['logo-cpp', 'C++', 'In dieser Sprache ist PS Menu geschrieben. Den Code hat die KI Claude nach meinen Vorgaben geschrieben.'],
-        ['logo-github', 'GitHub', 'Dort liegt der Code, zurzeit Version 0.9.0.'],
+        ['logo-github', 'GitHub', 'Dort liegen der Code und der Installer, zurzeit Version 1.0.0.'],
         ['logo-claude', 'Claude', 'Die KI hat den Code nach meinen Vorgaben geschrieben.'],
         ['logo-remotion', 'Remotion', 'Damit ist der Trailer entstanden: ein Video, das aus Code gebaut wird.'],
         ['logo-obs', 'OBS', 'Damit habe ich die Spielszenen aufgenommen.']
@@ -239,6 +240,7 @@ const INHALT = {
   },
 
   news: [
+    { datum: '2026-12-29', zeit: '29.12.2026', text: 'PS Menu 1.0.0 ist da, mit Installer für Windows.' },
     { datum: '2026-12-28', zeit: '28.12.2026', text: 'Der Trailer zu PS Menu ist auf YouTube.' },
     { datum: '2026-12-26', zeit: '26.12.2026', text: 'PS Menu 0.9.0 ist auf GitHub.' },
     { datum: '2026-10-01', zeit: '10/2026', text: 'Start des Informatikstudiums an der UNED.' },
@@ -259,7 +261,7 @@ const INHALT = {
     ['2026-07', '2026-07', 'telc C1, mündlicher Teil bestanden'],
     ['2026-10', '', 'Informatik an der UNED'],
     ['2026-12', '2026-12', 'Prüfung telc C1 Hochschule'],
-    ['2026-12', '2026-12', 'PS Menu 0.9.0 auf GitHub']
+    ['2026-12', '2026-12', 'PS Menu 1.0.0 auf GitHub']
   ],
 
   /* Seite "Kenntnisse". Logos: Namen aus js/logos.js */

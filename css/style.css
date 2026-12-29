@@ -1096,3 +1096,5 @@ body[data-seite=start] .impressum-fuss:not([hidden]){display:inline-flex;align-i
 /* LED: Quer- und Hochformat nebeneinander, ohne Löcher */
 @media (min-width:1000px){.abschnitt .fotos.drei{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:999px){.d-teil a{display:inline-flex;align-items:center;min-height:44px}}
+
+.held-knoepfe{display:flex;flex-wrap:wrap;gap:10px}

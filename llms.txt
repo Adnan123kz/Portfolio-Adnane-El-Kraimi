@@ -32,7 +32,7 @@
 - 06/2025 bis 11/2025: Verkäufer in Teilzeit, Bäcker Dries, Rheingau
 
 ## Projekte
-- [PS Menu](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/spielmenue): Version 0.9.0, Menü am PC, das sich mit dem PS5-Controller über dem laufenden Spiel öffnet. C++. Idee, Funktionen und Tests von Adnane, den Code hat die KI Claude geschrieben. [Trailer auf YouTube](https://www.youtube.com/watch?v=j0wfvRN_DNQ), mit Remotion gebaut.
+- [PS Menu](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/spielmenue): Version 1.0.0, Menü am PC, das sich mit dem PS5-Controller über dem laufenden Spiel öffnet. C++. Idee, Funktionen und Tests von Adnane, den Code hat die KI Claude geschrieben. [Trailer auf YouTube](https://www.youtube.com/watch?v=j0wfvRN_DNQ), mit Remotion gebaut.
 - [KI-Bilder](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/ki-bilder): eigenes Zusatzmodell (LoRA), trainiert mit OneTrainer auf dem eigenen Laptop (RTX 4060, 8 GB VRAM), Bilder mit ComfyUI
 - [LED-Licht](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/led): dimmbares Licht mit Arduino und Drehknopf
 - [PC-Eigenbau](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/pc): PC selbst zusammengebaut und eingerichtet
