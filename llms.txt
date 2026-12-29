@@ -1,0 +1,50 @@
+# Adnane El Kraimi
+
+> Portfolio von Adnane El Kraimi aus Wiesbaden. Er kommt aus Reus in Spanien, lebt seit Oktober 2024 in Deutschland, arbeitet als Verkäufer in einer Bäckerei und studiert seit 10/2026 Informatik im Fernstudium an der UNED. Die Seite ist auf Deutsch.
+
+## Seiten
+- [Portfolio](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/): Startseite mit Brief, Stempeln und Zwischenstand
+- [Projekte](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekte): fünf eigene Projekte
+- [Reise](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#reise): der Weg von Spanien nach Deutschland auf einer Karte
+- [Schule und Studium](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#schule): UNED, Deutschkurse, Abitur (Bachillerato), Gymnasium
+- [Deutschprüfungen](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#telc): vier Prüfungen und zwei Kurse
+- [Arbeit](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#arbeit): Backhaus Schröer und Bäcker Dries
+- [Kenntnisse](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#kenntnisse): Programmieren, Sprachen, Programme
+- [Kontakt](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#kontakt): Brief schreiben
+
+## Schule und Studium
+- seit 10/2026: Informatik im Fernstudium in Teilzeit an der UNED (Grundlagen der Programmierung, Mathematische Grundlagen der Informatik)
+- 12/2025: vom Schulamt Darmstadt für berufliche Zwecke der allgemeinen Hochschulreife gleichgestellt
+- 07/2024: Hochschulaufnahmeprüfung (PAU) an der Universitat Rovira i Virgili (URV)
+- 09/2022 bis 05/2024: Abitur (Bachillerato), Schwerpunkt Mathematik und Technik, Institut Gaudí und Institut Salvador Vilaseca, Reus
+- 09/2018 bis 06/2022: Gymnasium (ESO, Spanien), Col·legi La Presentació, Reus
+
+## Deutsch
+- 12/2026: telc C1 Hochschule, MainLingua Frankfurt: Prüfung am 19.12.2026, Ergebnis offen
+- 07/2026: telc Deutsch C1, VAkademie Mainz: mündlicher Teil bestanden, schriftlicher Teil offen
+- 05/2026: telc Deutsch B2, german studios Frankfurt, neben der Arbeit
+- 09/2025 bis 01/2026: Kurs B2, Prepare@HSRM, Hochschule RheinMain
+- 03/2025: telc Deutsch B1, did deutsch-institut Frankfurt
+- 10/2024 bis 04/2025: Intensivkurs bis B1, Evolanguage Mainz
+
+## Arbeit
+- seit 02/2026: Verkäufer in Vollzeit, Backhaus Schröer, Wiesbaden (Kundenberatung, Kasse, Frühschicht, internationales Team)
+- 06/2025 bis 11/2025: Verkäufer in Teilzeit, Bäcker Dries, Rheingau
+
+## Projekte
+- [PS Menu](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/spielmenue): Version 0.9.0, Menü am PC, das sich mit dem PS5-Controller über dem laufenden Spiel öffnet. C++. Idee, Funktionen und Tests von Adnane, den Code hat die KI Claude geschrieben. [Trailer auf YouTube](https://www.youtube.com/watch?v=j0wfvRN_DNQ), mit Remotion gebaut.
+- [KI-Bilder](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/ki-bilder): eigenes Zusatzmodell (LoRA), trainiert mit OneTrainer auf dem eigenen Laptop (RTX 4060, 8 GB VRAM), Bilder mit ComfyUI
+- [LED-Licht](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/led): dimmbares Licht mit Arduino und Drehknopf
+- [PC-Eigenbau](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/pc): PC selbst zusammengebaut und eingerichtet
+- [Diese Website](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/#projekt/website): Inhalte, Richtung und Auswahl von Adnane, Code von der KI Claude. Vorbild für Idee und Aufbau: carterogunsola.com
+
+## Kenntnisse
+- Programmieren: kennt die Grundlagen von HTML und CSS und arbeitet mit KI. JavaScript und Python lernt er gerade.
+- Sprachen: Spanisch und Katalanisch (Muttersprachen), Deutsch B2 (telc), C1 mündlich bestanden, Englisch B2, Darija (fließend), Arabisch (Grundkenntnisse), Italienisch (lernt er gerade)
+- Programme: VS Code, Git, GitHub, Office, Google Workspace, Obsidian, CapCut, After Effects, Remotion, Lightroom, OBS, Windows, macOS, Claude, ChatGPT, Gemini, DeepSeek, Muse, OpenCode, Hermes
+
+## Kontakt
+- [E-Mail](mailto:adnaplus6@gmail.com): adnaplus6@gmail.com
+- [GitHub](https://github.com/Adnan123kz): Code
+- [Instagram](https://www.instagram.com/adnaa__06/): privates Profil
+- [Lebenslauf](https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/Lebenslauf.pdf): PDF

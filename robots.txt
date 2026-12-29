@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adnan123kz.github.io/Portfolio-Adnane-El-Kraimi/sitemap.xml
